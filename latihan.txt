@@ -1,2 +1,3 @@
 Dokumentasi latihan git 
 versi pertama - penambahan deskripsi latihan 
+versi kedua - penambahan deskripsi latihan kedua 
